@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="From 11 kV to 3.3 V. Electrical engineer on site, Rust developer at home.">
 </picture>
 
-I am an electrical engineer in Tangier, Morocco. At work I test and commission medium and low voltage systems for port electrification. At home I write the software that runs and watches my own server.
+I am an electrical engineer in Tangier, Morocco. At work I test and commission medium and low voltage systems for port electrification. At home I write the softwares that runs and watches my own server.
 
 ### Building now
 
